@@ -1,4 +1,3 @@
-
 import argparse
 from pathlib import Path
 from src.isa import OPCODES, FIELD_WIDTHS, encode_instruction

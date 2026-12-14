@@ -41,14 +41,17 @@ class InterpreterTests(unittest.TestCase):
         memory = self.run_source(source)
         self.assertEqual(memory[200], 11)
 
+    
     def test_vector_comparison(self):
         source = (
+            "PUSH 90\nPUSH 90\nSTORE 0\n"
             "PUSH 90\nPUSH 100\nSTORE 0\n"
             "PUSH 100\nLOAD 0\nEQ 90\n"
             "PUSH 200\nSTORE 0\n"
         )
         memory = self.run_source(source)
         self.assertEqual(memory[200], 1)
+
 
     def test_equality_false(self):
         source = (
